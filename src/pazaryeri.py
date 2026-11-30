@@ -20,7 +20,7 @@ import math
 from datetime import date
 
 # Üreticinin satabileceği yerler. "Kendi satışım" komisyonsuz (elden, WhatsApp, kendi sitesi).
-PLATFORMLAR = ["Kendi satışım", "Trendyol", "Hepsiburada", "Shopier"]
+PLATFORMLAR = ["Kendi satışım", "Trendyol", "Hepsiburada", "Pazarama", "Shopier"]
 
 # Oranı panelde nerede bulacağına dair yol tarifi (oranın kendisi değil, yeri).
 NEREDE_YAZAR = {
@@ -28,6 +28,8 @@ NEREDE_YAZAR = {
                 "Kargo ve hizmet/işlem bedelleri Finans → Hakediş ekranındaki kesinti satırlarında görünür.",
     "Hepsiburada": "Hepsiburada İş Ortağım paneli → Finans → Komisyon ve Hizmet Bedelleri. "
                    "Komisyonlar KDV hariç ilan edilir; hakediş ekranında KDV'li tutarı görürsünüz.",
+    "Pazarama": "Pazarama satıcı panelinizde komisyon ve kesintiler finans/hakediş ekranında "
+                "listelenir; sözleşmenizdeki kategori oranı esastır. Oranı panelinizden okuyup buraya yazın.",
     "Shopier": "Shopier paneli → Ayarlar / Ödemeler → İşlem ücretleri. Oran satış hacmine ve ödeme "
                "tipine (tek çekim, taksit, havale) göre değişebilir.",
     "Kendi satışım": "Elden, WhatsApp ya da kendi sitenizden satışta pazaryeri komisyonu olmaz; "

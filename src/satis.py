@@ -4,7 +4,7 @@
 
   • Fiyat hesaplayıcı : emeği de sayan, komisyonu ve kargoyu içeren şeffaf formül (yapay zekâ yok)
   • Müşteriye cevap   : hazır cevap şablonları (yapay zekâ yok) + mesaja özel cevap taslağı (Gemini)
-  • Pazaryeri ilanı   : Trendyol / Hepsiburada biçiminde ilan + ayrı çeviri aracı (Gemini)
+  • Pazaryeri ilanı   : Trendyol / Hepsiburada / Pazarama biçiminde ilan + ayrı çeviri aracı (Gemini)
   • Özel günler       : kurala göre hesaplanan günler (yapay zekâ yok) + kampanya önerisi (Gemini)
 
 Komisyon ve vergi oranları bilerek koda gömülmedi: platformlar oranları sık değiştirir ve
@@ -172,7 +172,7 @@ def sesli_cevap_duzenle(ham_metin: str, ton: str = "🌸 Samimi", ozenli: bool =
 # ---------------------------------------------------------------------------
 # Pazaryeri ilanı ve çeviri
 # ---------------------------------------------------------------------------
-PLATFORMLAR = {"🟠 Trendyol": "tr", "🟧 Hepsiburada": "tr"}
+PLATFORMLAR = {"🟠 Trendyol": "tr", "🟧 Hepsiburada": "tr", "🟣 Pazarama": "tr"}
 TR_BASLIK = 100
 
 
